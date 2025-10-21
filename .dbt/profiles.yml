@@ -1,0 +1,17 @@
+# minimal local profile using postgres adapter; update if needed
+shared: &shared
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: 127.0.0.1
+      port: 5432
+      user: postgres
+      password: postgres
+      dbname: dbt_db
+      schema: dbt_schema
+      threads: 1
+
+# match project profile name
+dbt_project:
+  <<: *shared

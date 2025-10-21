@@ -47,4 +47,4 @@ final_data as (
 )
 
 -- Select the final dataset for insertion
-select * from existing_data
+select * from final_data
